@@ -1,11 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Vazifalar — bosh sahifa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
-<body>
-    
+<body data-page="home">
+    <header class="site-header">
+        <a class="brand" href="common.html"><span class="brand-mark">V</span> Vazifalar</a>
+        <nav class="site-nav" aria-label="Asosiy menyu">
+            <a class="active" href="common.html">Bosh sahifa</a>
+            <a href="common2.html">Vazifalar</a>
+            <a href="common3.html">Statistika</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">KUNINGIZNI REJALASHTIRING</p>
+                <h1>Salom! Rejalaringiz tayyor.</h1>
+                <p class="muted">Vazifalarni yozib boring, bajarganlaringizni belgilang.</p>
+            </div>
+            <span class="welcome-icon" aria-hidden="true">✦</span>
+        </section>
+
+        <section class="stats-grid" aria-label="Vazifalar qisqacha">
+            <article class="stat-card"><span>Jami vazifalar</span><strong id="total-count">0</strong></article>
+            <article class="stat-card"><span>Bajarilgan</span><strong id="done-count">0</strong></article>
+            <article class="stat-card"><span>Jarayonda</span><strong id="open-count">0</strong></article>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <div><p class="eyebrow">YANGI REJA</p><h2>Vazifa qo‘shish</h2></div>
+            </div>
+            <form id="task-form" class="task-form">
+                <label class="sr-only" for="task-title">Vazifa nomi</label>
+                <input id="task-title" name="title" type="text" maxlength="100" placeholder="Masalan: Kitob o‘qish" required>
+                <button class="button button-primary" type="submit">+ Qo‘shish</button>
+            </form>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <div><p class="eyebrow">RO‘YXATINGIZDAN</p><h2>So‘nggi vazifalar</h2></div>
+                <a class="text-link" href="common2.html">Barchasini ko‘rish →</a>
+            </div>
+            <ul id="recent-tasks" class="task-list"></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">Vazifalar — oddiy reja, samarali kun.</footer>
 </body>
 </html>

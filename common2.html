@@ -1,11 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Vazifalar — ro‘yxat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
-<body>
-    
+<body data-page="tasks">
+    <header class="site-header">
+        <a class="brand" href="common.html"><span class="brand-mark">V</span> Vazifalar</a>
+        <nav class="site-nav" aria-label="Asosiy menyu">
+            <a href="common.html">Bosh sahifa</a>
+            <a class="active" href="common2.html">Vazifalar</a>
+            <a href="common3.html">Statistika</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">HAMMASI BIR JOYDA</p>
+            <h1>Vazifalarim</h1>
+            <p class="muted">Vazifani bajardingizmi? Belgilang yoki kerak bo‘lmasa o‘chirib tashlang.</p>
+        </section>
+
+        <section class="panel">
+            <div class="task-toolbar">
+                <h2>Vazifalar ro‘yxati</h2>
+                <label class="sr-only" for="task-filter">Vazifalarni filtrlash</label>
+                <select id="task-filter">
+                    <option value="all">Barchasi</option>
+                    <option value="open">Jarayonda</option>
+                    <option value="done">Bajarilgan</option>
+                </select>
+            </div>
+            <ul id="all-tasks" class="task-list task-list-large"></ul>
+            <p id="list-message" class="form-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">O‘zgarishlar avtomatik saqlanadi.</footer>
 </body>
 </html>

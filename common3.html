@@ -1,11 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Vazifalar — statistika</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
-<body>
-    
+<body data-page="stats">
+    <header class="site-header">
+        <a class="brand" href="common.html"><span class="brand-mark">V</span> Vazifalar</a>
+        <nav class="site-nav" aria-label="Asosiy menyu">
+            <a href="common.html">Bosh sahifa</a>
+            <a href="common2.html">Vazifalar</a>
+            <a class="active" href="common3.html">Statistika</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">NATIJALARINGIZ</p>
+            <h1>Kunlik taraqqiyot</h1>
+            <p class="muted">Vazifalaringiz holati shu yerda yangilanib boradi.</p>
+        </section>
+
+        <section class="stats-grid stats-grid-wide" aria-label="Umumiy statistika">
+            <article class="stat-card"><span>Jami vazifalar</span><strong id="stats-total">0</strong><small>Yaratilgan vazifalar</small></article>
+            <article class="stat-card"><span>Bajarilgan</span><strong id="stats-done">0</strong><small>Ro‘yxatdan belgilangan</small></article>
+            <article class="stat-card"><span>Jarayonda</span><strong id="stats-open">0</strong><small>Hali bajarilmagan</small></article>
+        </section>
+
+        <section class="panel progress-panel">
+            <div class="section-heading">
+                <div><p class="eyebrow">UMUMIY NATIJA</p><h2>Bajarilish darajasi</h2></div>
+                <strong id="completion-rate" class="completion-rate">0%</strong>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Vazifalarning bajarilish darajasi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="progress-bar"></span>
+            </div>
+            <p id="progress-caption" class="muted">Hozircha vazifalar yo‘q. Bosh sahifadan vazifa qo‘shing.</p>
+            <a class="button button-primary inline-button" href="common.html">Vazifa qo‘shish</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">Kichik qadamlar katta natija beradi.</footer>
 </body>
 </html>
